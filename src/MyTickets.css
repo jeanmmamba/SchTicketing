@@ -1,0 +1,29 @@
+.mytickets-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.mytickets-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.mytickets-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mytickets-table th,
+.mytickets-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.mytickets-table th {
+  background-color: #f8f9fa;
+  text-align: left;
+}
